@@ -1,0 +1,95 @@
+import type { Product, StockMovement } from "@/lib/types";
+
+export const initialProducts: Product[] = [
+  {
+    id: "pr-1",
+    sku: "SCN-200",
+    name: "Handheld barcode scanner",
+    unit: "each",
+    sellPrice: 1850,
+    reorderLevel: 8,
+  },
+  {
+    id: "pr-2",
+    sku: "LBL-80",
+    name: "Thermal label roll (80mm)",
+    unit: "roll",
+    sellPrice: 95,
+    reorderLevel: 40,
+  },
+  {
+    id: "pr-3",
+    sku: "PAD-10",
+    name: "Warehouse tablet 10\"",
+    unit: "each",
+    sellPrice: 4200,
+    reorderLevel: 4,
+  },
+  {
+    id: "pr-4",
+    sku: "CAB-USB",
+    name: "USB-C charging cable",
+    unit: "each",
+    sellPrice: 85,
+    reorderLevel: 20,
+  },
+];
+
+export const initialMovements: StockMovement[] = [
+  {
+    id: "mv-1",
+    productId: "pr-1",
+    type: "in",
+    quantity: 24,
+    note: "Opening stock",
+    createdAt: "2026-08-01T09:00:00.000Z",
+  },
+  {
+    id: "mv-2",
+    productId: "pr-1",
+    type: "out",
+    quantity: 18,
+    note: "Harbor Logistics order",
+    createdAt: "2026-08-10T11:20:00.000Z",
+  },
+  {
+    id: "mv-3",
+    productId: "pr-2",
+    type: "in",
+    quantity: 120,
+    note: "Supplier delivery",
+    createdAt: "2026-08-04T08:15:00.000Z",
+  },
+  {
+    id: "mv-4",
+    productId: "pr-2",
+    type: "out",
+    quantity: 95,
+    note: "Store replenishment",
+    createdAt: "2026-08-14T14:00:00.000Z",
+  },
+  {
+    id: "mv-5",
+    productId: "pr-3",
+    type: "in",
+    quantity: 10,
+    note: "Opening stock",
+    createdAt: "2026-08-01T09:00:00.000Z",
+  },
+  {
+    id: "mv-6",
+    productId: "pr-3",
+    type: "out",
+    quantity: 8,
+    note: "Pilot sites",
+    createdAt: "2026-08-12T16:40:00.000Z",
+  },
+  {
+    id: "mv-7",
+    productId: "pr-4",
+    type: "in",
+    quantity: 50,
+    note: "Opening stock",
+    createdAt: "2026-08-01T09:00:00.000Z",
+  },
+];
